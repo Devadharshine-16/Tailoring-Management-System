@@ -1,0 +1,16 @@
+<div class="form-container">
+  <h2>Customer Measurement Form</h2>
+  <form (ngSubmit)="submitMeasurement()">
+    <input type="text" placeholder="Customer Name" [(ngModel)]="measurement.customerName" name="customerName" required>
+    <input type="number" placeholder="Chest (in inches)" [(ngModel)]="measurement.chest" name="chest" required>
+    <input type="number" placeholder="Waist (in inches)" [(ngModel)]="measurement.waist" name="waist" required>
+    <input type="number" placeholder="Hip (in inches)" [(ngModel)]="measurement.hip" name="hip" required>
+    <input type="number" placeholder="Sleeve Length" [(ngModel)]="measurement.sleeveLength" name="sleeveLength" required>
+    <input type="number" placeholder="Pant Length" [(ngModel)]="measurement.pantLength" name="pantLength" required>
+    <button type="submit">Save Measurement</button>
+  </form>
+</div>
+
+<div class="footer">
+  <p>&copy; 2023 Tailoring Management System. All rights reserved.</p>
+</div>
